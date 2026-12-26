@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: d5cfeb2fd49ea4b4fbcaca64d80490dc
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - The Fruit Star
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: b475e6c0b8054834ba6493818ca37112, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
