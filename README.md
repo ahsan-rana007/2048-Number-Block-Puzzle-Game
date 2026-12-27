@@ -1,5 +1,7 @@
 # 2048 Number Block Puzzle Game
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/2048-Number-Block-Puzzle-Game/)**
+
 A Unity mobile puzzle game that mixes 2048-style number merging with drag-and-drop block placement. Drag numbered tiles onto the board, merge matching values to grow bigger numbers, and keep the grid from filling up as new rows are added.
 
 ## Gameplay / Features
